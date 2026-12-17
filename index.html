@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrySpecs — Try Any Glasses From a Photo in Real-Time 3D AR</title>
+  <meta name="description" content="Snap or paste 1 front photo (plus an optional side photo) of any pair of glasses and preview them on your face in real-time 3D TrueDepth AR. 100% on-device and private." />
+  <link rel="icon" type="image/png" href="./icon-1024.png" />
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --card: #14141c;
+      --border: rgba(255, 255, 255, 0.09);
+      --gold: #d9b46f;
+      --gold-light: #f2d49b;
+      --ivory: #f7f5f0;
+      --muted: #9a9aa6;
+      --emerald: #40d096;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", Inter, system-ui, sans-serif;
+      background: radial-gradient(circle at top center, #1a1a24 0%, var(--bg) 52%);
+      color: var(--ivory);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 72px; }
+    header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 56px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ivory); font-weight: 700; font-size: 18px; }
+    .brand img { width: 42px; height: 42px; border-radius: 11px; border: 1px solid rgba(217,180,111,0.35); }
+    nav { display: flex; gap: 20px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover { color: var(--gold-light); }
+    .hero { text-align: center; max-width: 680px; margin: 0 auto 56px; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: rgba(64, 208, 150, 0.12); color: var(--emerald);
+      border: 1px solid rgba(64, 208, 150, 0.28); margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 18px; }
+    h1 span { background: linear-gradient(135deg, var(--gold-light), var(--gold)); -webkit-background-clip: text; color: transparent; }
+    .lead { font-size: 17px; color: var(--muted); margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 48px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 20px; padding: 22px;
+    }
+    .card h3 { font-size: 16px; color: var(--gold-light); margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border); padding-top: 24px;
+      display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between;
+      font-size: 13px; color: var(--muted);
+    }
+    footer a { color: var(--gold-light); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./index.html">
+        <img src="./icon-1024.png" alt="TrySpecs icon" />
+        <span>TrySpecs</span>
+      </a>
+      <nav>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">100% On-Device • Zero Cloud Uploads</div>
+      <h1>Try Any Glasses From a Photo. <span>In Real-Time 3D AR.</span></h1>
+      <p class="lead">
+        Found frames online or in a shop? Snap or paste 1 front photo (plus an optional side photo) and see how they fit on your face in true millimeter-scale 3D AR — powered locally on your iPhone.
+      </p>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h3>1 Front Photo + Optional Side</h3>
+        <p>Import from Photos, Camera, or paste straight from Safari. Apple Vision lifts frames locally and turns clear lenses into translucent glass.</p>
+      </div>
+      <div class="card">
+        <h3>TrueDepth AR &amp; Head Occlusion</h3>
+        <p>Curved lenses, real-world millimeter width sizing, 3D sculpted or photo-mapped temples, and natural depth occlusion when turning your head.</p>
+      </div>
+      <div class="card">
+        <h3>Private By Design</h3>
+        <p>No accounts, no subscriptions, no servers. Your camera feed, face mesh, and glasses wardrobe never leave your iPhone.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Ali Atakan Kartli • TrySpecs</span>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="./support.html">Support</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
